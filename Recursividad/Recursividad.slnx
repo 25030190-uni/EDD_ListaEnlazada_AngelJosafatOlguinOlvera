@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Ejercicio01/Ejercicio01.csproj" Id="7e07fd5f-8682-4a8c-a453-6ab10ae104a6" />
+  <Project Path="../Ejercicio02/Ejercicio02.csproj" Id="15bc8efb-cb10-428a-ade4-385faaec5b60" />
+  <Project Path="../Ejercicio03/Ejercicio03.csproj" Id="491e8c34-1842-44d5-9b6a-8c746843bba7" />
+  <Project Path="Recursividad.csproj" Id="c0edc64f-ecc6-47b5-87b6-34377ae6593d" />
+</Solution>
