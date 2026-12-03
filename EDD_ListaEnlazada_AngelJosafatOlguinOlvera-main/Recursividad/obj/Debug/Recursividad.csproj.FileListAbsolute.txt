@@ -1,0 +1,7 @@
+C:\Proyectos\EDAT\Recursividad\obj\Debug\Recursividad.csproj.AssemblyReference.cache
+C:\Proyectos\EDAT\Recursividad\obj\Debug\Recursividad.csproj.CoreCompileInputs.cache
+C:\Proyectos\EDAT\Recursividad\bin\Debug\Recursividad.exe.config
+C:\Proyectos\EDAT\Recursividad\bin\Debug\Recursividad.exe
+C:\Proyectos\EDAT\Recursividad\bin\Debug\Recursividad.pdb
+C:\Proyectos\EDAT\Recursividad\obj\Debug\Recursividad.exe
+C:\Proyectos\EDAT\Recursividad\obj\Debug\Recursividad.pdb
