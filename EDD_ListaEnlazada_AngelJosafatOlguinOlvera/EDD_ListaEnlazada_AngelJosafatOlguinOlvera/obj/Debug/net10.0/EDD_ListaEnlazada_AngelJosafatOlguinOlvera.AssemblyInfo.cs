@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EDD_ListaEnlazada_AngelJosafatOlguinOlvera")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf2947a10ff65fc9a6386ff968d9409dd4fee1d6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9d4ee3f53140bbec8ceb3a67c3b2721976791730")]
 [assembly: System.Reflection.AssemblyProductAttribute("EDD_ListaEnlazada_AngelJosafatOlguinOlvera")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EDD_ListaEnlazada_AngelJosafatOlguinOlvera")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
